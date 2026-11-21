@@ -11,10 +11,17 @@
             "id": "27ff1c86b2f5970e",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "canvas",
+              "state": {
+                "file": "Untitled 1.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled 1"
             }
           }
         ]
@@ -90,6 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Untitled 1.canvas",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +107,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for Untitled 1"
             }
           },
           {
@@ -184,6 +192,8 @@
   },
   "active": "27ff1c86b2f5970e",
   "lastOpenFiles": [
+    "Untitled 1.canvas",
+    "Untitled",
     "SETUP.md",
     "resume.md",
     "20 Areas/22 Finance/_dashboard.md",
